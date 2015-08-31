@@ -11,7 +11,8 @@ Themes from last year
 
 
 ------  
-**Project Pitch: Automated Journalism  **  
+
+**Project Pitch: Automated Journalism**  
 Name: Omar Bari  
 
 Nate Silver became famous for predicting the 2008 election. He used his name recognition to start the site fivethirtyeight.com. Upcoming is the 2016 election, presenting us with a chance to showcase a project that is highly searched/relevant. The main focus of this project is to automate journalism using a data science approach. Design and visualization are also major components of this project. Two potential topics are presented. Topics are broad in nature to allow groups full control of methodology.  
@@ -27,5 +28,6 @@ Similar to the election, people searching for informative sports analytics is at
 * 1-2: Web Development and Design
 * 2-3: Data Scientists (Natural Language Processing, Machine Learning)
 * 1-2: Data Visualization
-* 0-1: Data Retrieval, Data Storage, Back-end for web development
+* 0-1: Data Retrieval, Data Storage, Back-end for web development  
+
 ------
