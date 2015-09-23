@@ -9,3 +9,14 @@ Interactive Group Project in VR for solving physical puzzles, like in the [Cryst
  * Meeting time: Monday in Lab
  * Notes: Made up project
 
+### Inventory and Sales Software
+
+Easy to use POS system for local retailers
+
+* Group Size: ~5
+* Contact: jessevanwinkle@gmail.com
+* Meeting Time: Wednesday Lab
+
+
+
+
