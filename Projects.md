@@ -17,6 +17,10 @@ Easy to use POS system for local retailers
 * Contact: jessevanwinkle@gmail.com
 * Meeting Time: Wednesday Lab
 
+### Mobile App for Bluetooth Remote Control Board
 
+* Group Size: 4
+* Contact: weifei6441@gmail.com, s584y458@ku.edu
+* Meeting time: Wednesday Lab
 
 
