@@ -30,6 +30,7 @@ Eye Tracking Software
  * Group Size: 7 (Closed)
  * Contact: joshua.marple@ku.edu
  * Meeting time: Wednesday 4-6pm, Another 2 hour slot Pending. 
- * Notes: This project will be in collaboration with Dr. Jon Brumberg of the Speech-Language-Hearing Department  
+ * Notes: This project will be in collaboration with Dr. Jon Brumberg of the 
+          Speech-Language-Hearing Department  
           and use already developed hardware.
 
