@@ -33,3 +33,11 @@ Eye Tracking Software
  * Notes: This project will be in collaboration with Dr. Jon Brumberg of the 
           Speech-Language-Hearing Department and use already developed hardware.
 
+### Historical Data Visualization Tools
+
+JavaScript library to enhance interaction with historical data. 
+(tl-js.github.io)
+
+ * Group Size: 6 
+ * Contact: colejurden@gmail.com
+ * Meeting time: Monday Lab
