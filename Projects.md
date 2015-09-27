@@ -36,8 +36,7 @@ Eye Tracking Software
 ### Historical Data Visualization Tools
 
 JavaScript library to enhance interaction with historical data. 
-[github page](https://tl-js.github.io)
-
+ * [github page](https://tl-js.github.io)
  * Group Size: 6 
  * Contact: colejurden@gmail.com
  * Meeting time: Monday Lab
