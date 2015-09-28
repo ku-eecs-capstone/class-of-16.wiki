@@ -40,3 +40,11 @@ JavaScript library to enhance interaction with historical data.
  * Group Size: 6 
  * Contact: colejurden@gmail.com, mpthornbrugh@gmail.com
  * Meeting time: Wednesday Lab
+
+### Event Planner
+
+Application to help plan around an event (ex. find a concert then restaurants around that are labeled "quick" so you can eat before then make it to the concert, etc.)
+
+ * Group Size: 4 (possibly 6)
+ * Contact: stefan.mendoza@ku.edu, oso@ku.edu
+ * Meeting Time: Monday Lab (4pm)
