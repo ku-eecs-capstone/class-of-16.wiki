@@ -48,3 +48,14 @@ iOS app to help plan around an event (ex. find a concert then restaurants around
  * Group Size: 4 (possibly 6)
  * Contact: stefan.mendoza@ku.edu, oso@ku.edu
  * Meeting Time: Monday Lab (4pm)
+
+### Geofence Audio Geo-Location Application
+
+Intuitive Geofences with actionable triggers.
+
+ * Group Size: 4
+ * Open to additional members.
+ * Contact: [samiam1@ku.edu](mail.ku.edu)
+ * Meeting time: Monday Lab
+ * Current Platform: Android
+ * Possible Uses: Museum tours, interactive outdoor games, checkpoints for joggers.
