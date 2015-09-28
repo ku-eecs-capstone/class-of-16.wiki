@@ -67,3 +67,12 @@ Windows Manager for Linux system that uses 3D space. Specifically designed to in
  * Group Size: 4 (closed unless someone really needs a group) 
  * Contact: dconway2@ku.edu
  * Meeting time: Wednesday Lab and as needed
+
+### VR Universe
+
+A VR Solar System exploration app for Occulus Rift or Google Cardboard with the purpose of education. The goal is user interactivity and exploration to the particle level. 
+
+ * Group Size: 3
+ * Looking for: Graphics, Android, VR experience or interest
+ * Meeting time: Monday Lab
+ * Contact: Nicole (nicole.maneth@gmail.com), Emily (emsmith5@ku.edu), David (dgier@ku.edu)
