@@ -39,4 +39,4 @@ JavaScript library to enhance interaction with historical data.
  * [Github page](https://tl-js.github.io)
  * Group Size: 6 
  * Contact: colejurden@gmail.com, mpthornbrugh@gmail.com
- * Meeting time: Monday Lab
+ * Meeting time: Wednesday Lab
