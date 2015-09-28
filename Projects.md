@@ -59,3 +59,11 @@ Intuitive Geofences with actionable triggers.
  * Meeting time: Monday Lab
  * Current Platform: Android
  * Possible Uses: Museum tours, interactive outdoor games, checkpoints for joggers.
+
+### 3D Linux Windows Manager
+
+Windows Manager for Linux system that uses 3D space. Specifically designed to interface with LeapMotion.
+
+ * Group Size: 4 (closed unless someone really needs a group) 
+ * Contact: dconway2@ku.edu
+ * Meeting time: Wednesday Lab and as needed
