@@ -42,8 +42,7 @@ iOS app to help plan around an event (ex. find a concert then restaurants around
 
 Intuitive Geofences with actionable triggers.
 
- * Group Size: 4
- * Open to additional members.
+ * Group Size: 6
  * Contact: [samiam1@ku.edu](mail.ku.edu)
  * Meeting time: Monday Lab
  * Current Platform: Android
