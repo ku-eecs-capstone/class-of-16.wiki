@@ -73,3 +73,12 @@ Assistive device for visual and hearing impairments.
  * Group Size: 8
  * Meeting time: Wednesday Lab
  * Contact: Murl (mwestheffer@gmail.com)
+
+### iPad Smart Sheet Music
+
+A tablet-based experience based around storing immense amounts of sheet music and assisting musicians during practice and performance. The application will highlight where the performer is in the music and turn the pages as they play in a tactile, clean, and smooth interface.
+
+ * Group Size: 6
+ * Looking for: Graphics, iOS, Music Theory specialists
+ * Meeting time: Wednesday Lab
+ * Contact: Sikai Xiao (sxiao94@gmail.com), Eugene Raygoredetsky (eugenerku@gmail.com), Kyle Roush (roush.kyle@gmail.com), Sam Benson (sambenson@ku.edu), Eric Chanthorabout (e882c516@ku.edu)
