@@ -8,7 +8,7 @@ Easy to use POS system for local retailers
 
 ### Mobile App for Bluetooth Remote Control Board
 
-* Group Size: 4
+* Group Size: 4 (Closed)
 * Contact: weifei6441@gmail.com, s584y458@ku.edu
 * Meeting time: Wednesday Lab
 
