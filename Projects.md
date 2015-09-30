@@ -63,4 +63,4 @@ A VR Solar System exploration app for Occulus Rift or Google Cardboard with the 
  * Group Size: 3
  * Looking for: Graphics, Android, VR experience or interest
  * Meeting time: Monday Lab
- * Contact: Nicole (nicole.maneth@gmail.com), Emily (emsmith5@ku.edu), David (dgier@ku.edu)
+ * Contact: Nicole (nicole.maneth@gmail.com), Emily (easmith5@ku.edu), David (dgier@ku.edu)
