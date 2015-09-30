@@ -65,3 +65,11 @@ A VR Solar System exploration app for Occulus Rift or Google Cardboard with the 
  * Looking for: Graphics, Android, VR experience or interest
  * Meeting time: Monday Lab
  * Contact: Nicole (nicole.maneth@gmail.com), Emily (easmith5@ku.edu), David (dgier@ku.edu)
+
+### VR/AR Assistive Device
+
+Assistive device for visual and hearing impairments.
+
+ * Group Size: 8
+ * Meeting time: Wednesday Lab
+ * Contact: Murl (mwestheffer@gmail.com)
