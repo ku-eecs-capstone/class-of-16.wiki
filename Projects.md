@@ -22,7 +22,7 @@ Eye Tracking Software
  * Notes: This project will be in collaboration with Dr. Jon Brumberg of the 
           Speech-Language-Hearing Department and use already developed hardware.
 
-### Historical Data Visualization Tools
+### Biographical Data Visualization Tools
 
 JavaScript library to enhance interaction with historical data. 
  * [Github page](https://tl-js.github.io)
