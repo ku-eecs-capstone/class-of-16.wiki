@@ -27,7 +27,7 @@ Eye Tracking Software
 JavaScript library to enhance interaction with historical data. 
  * [Github page](https://tl-js.github.io)
  * Group Size: 6 
- * Contact: colejurden@gmail.com, mpthornbrugh@gmail.com
+ * Contact: colejurden@gmail.com, mpthornbrugh@gmail.com, HarrisonH@ku.edu, chinmay.ratnaparkhi@gmail.com, l290w868@gmail.com shsudekum@gmail.com
  * Meeting time: Wednesday Lab
 
 ### Event Planner
