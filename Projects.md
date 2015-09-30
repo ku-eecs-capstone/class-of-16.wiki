@@ -36,7 +36,7 @@ Chinmay (chinmay.ratnaparkhi@gmail.com), Lei (l290w868@gmail.com), Sam (shsudeku
 iOS app to help plan around an event (ex. find a concert then restaurants around that are labeled "quick" so you can eat before then make it to the concert, etc.)
 
  * Group Size: 6 (Closed)
- * Contact: stefan.mendoza@ku.edu, oso@ku.edu
+ * Contact: Stefan Mendoza (stefan.mendoza@ku.edu), Alex Ugarte (oso@ku.edu)
  * Meeting Time: Monday Lab (4pm)
 
 ### Geofence Audio Geo-Location Application
