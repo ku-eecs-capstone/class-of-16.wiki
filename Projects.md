@@ -44,7 +44,7 @@ iOS app to help plan around an event (ex. find a concert then restaurants around
 Intuitive Geofences with actionable triggers.
 
  * Group Size: 6
- * Contact: [samiam1@ku.edu](mail.ku.edu)
+ * Contact: [samiam1@ku.edu](mail.ku.edu) , Roxanne Calderon (rox.j.calderon@gmail.com)
  * Meeting time: Monday Lab
  * Current Platform: Android
  * Possible Uses: Museum tours, interactive outdoor games, checkpoints for joggers.
