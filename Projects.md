@@ -74,6 +74,16 @@ Assistive device for visual and hearing impairments.
  * Meeting time: Wednesday Lab
  * Contact: Murl (mwestheffer@gmail.com)
 
+### Oculus Rift Yu-Gi-Oh
+
+A card game in a virtual world.
+
+ * Group Size: 3 (looking for third member)
+ * Looking for: Interest or knowledge in game engines (Unity, Unreal), interest or knowledge of c#
+ * Meeting time: Monday and/or Wednesday lab
+ * Contact: Jackson (j573m923@ku.edu)
+
+
 ### iPad Smart Sheet Music
 
 A tablet-based experience based around storing immense amounts of sheet music and assisting musicians during practice and performance. The application will highlight where the performer is in the music and turn the pages as they play in a tactile, clean, and smooth interface.
