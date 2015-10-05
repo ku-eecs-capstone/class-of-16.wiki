@@ -81,7 +81,8 @@ A tablet-based experience based around storing immense amounts of sheet music an
  * Group Size: 6
  * Looking for: Graphics, iOS, Music Theory specialists
  * Meeting time: Wednesday Lab
- * Contact: Sikai Xiao (sxiao94@gmail.com), Eugene Raygoredetsky (eugenerku@gmail.com), Kyle Roush (roush.kyle@gmail.com), Sam Benson (sambenson@ku.edu), Eric Chanthorabout (e882c516@ku.edu)
+ * Contact: Sikai Xiao (sxiao94@gmail.com), Eugene Raygoredetsky (eugenerku@gmail.com), Kyle Roush (roush.kyle@gmail.com), Sam Benson (sambenson@ku.edu), Eric Chanthorabout (e882c516@ku.edu), Young Liu
+(youngliu323@gmail.com)
 
 ### Web-based Chat System
 
