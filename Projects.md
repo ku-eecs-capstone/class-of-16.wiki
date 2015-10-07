@@ -24,7 +24,7 @@ Eye Tracking Software
 
 ### Biographical Data Visualization Tools
 
-JavaScript library to enhance interaction with historical data. 
+Designing and using an advanced JavaScript library to present biographical information in a visual manner 
  * [Github page](https://tl-js.github.io)
  * Group Size: 5
  * Contact: Michael (mpthornbrugh@gmail.com), Harrison (HarrisonH@ku.edu), 
