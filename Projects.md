@@ -78,9 +78,9 @@ Assistive device for visual and hearing impairments.
 
 A card game in a virtual world.
 
- * Group Size: 3 (looking for third member)
+ * Group Size: 4
  * Looking for: Interest or knowledge in game engines (Unity, Unreal), interest or knowledge of c#
- * Meeting time: Monday and/or Wednesday lab
+ * Meeting time: Wednesday lab
  * Contact: Jackson (j573m923@ku.edu)
 
 
