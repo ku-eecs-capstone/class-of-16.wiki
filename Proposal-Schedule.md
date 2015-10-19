@@ -13,7 +13,7 @@
 3.  
 
 ## Monday, November 2nd:  
-1.  
+1.  Event Planner (Stefan, Taylor, Alex, Noah, Warren, Giordanno)
 2.  
 3.  
 
