@@ -49,6 +49,7 @@ Intuitive Geofences with actionable triggers.
      * Gehrig Keane
      * Samuel Lamb
      * Austin Sievert
+     * Sam Groth
  * Contact: [samiam1@ku.edu](mail.ku.edu) , Roxanne Calderon (rox.j.calderon@gmail.com)
  * Meeting time: Monday Lab
  * Current Platform: Android
