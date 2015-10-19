@@ -16,3 +16,8 @@
 1.  
 2.  
 3.  
+
+## Friday, November 6th:  
+1.  
+2.  
+3.  
