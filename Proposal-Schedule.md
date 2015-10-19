@@ -8,7 +8,7 @@
 3.  
 
 ## Friday, October 30th:  
-1.  
+1.  Geofencing (Roxanne, Sam, Samuel, Gehrig, Joseph, Austin)
 2.  
 3.  
 
