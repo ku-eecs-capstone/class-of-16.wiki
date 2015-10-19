@@ -44,6 +44,11 @@ iOS app to help plan around an event (ex. find a concert then restaurants around
 Intuitive Geofences with actionable triggers.
 
  * Group Size: 6
+     * Roxanne Calderon
+     * Joseph Champion 
+     * Gehrig Keane
+     * Samuel Lamb
+     * Austin Sievert
  * Contact: [samiam1@ku.edu](mail.ku.edu) , Roxanne Calderon (rox.j.calderon@gmail.com)
  * Meeting time: Monday Lab
  * Current Platform: Android
