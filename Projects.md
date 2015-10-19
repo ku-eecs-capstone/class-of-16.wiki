@@ -53,7 +53,12 @@ Intuitive Geofences with actionable triggers.
 
 Windows Manager for Linux system that uses 3D space. Specifically designed to interface with LeapMotion.
 
- * Group Size: 4 (closed unless someone really needs a group) 
+ * Group Members:
+   * Dawson Conway
+   * Jordan Miller
+   * Timothy Frese
+   * Parker Riley
+   - Zak Wohlschlegel (Graphic Designer)
  * Contact: dconway2@ku.edu
  * Meeting time: Wednesday Lab and as needed
 
