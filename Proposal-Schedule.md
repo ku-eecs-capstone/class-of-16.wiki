@@ -1,19 +1,19 @@
-# Friday, October 23rd:  
+## Friday, October 23rd:  
 1.  
 2.  
 3.  
 
-# Monday, October 26th:  
+## Monday, October 26th:  
 1.  
 2.  
 3.  
 
-# Friday, October 30th:  
+## Friday, October 30th:  
 1.  
 2.  
 3.  
 
-# Monday, November 2nd:  
+## Monday, November 2nd:  
 1.  
 2.  
 3.  
