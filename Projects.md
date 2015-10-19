@@ -109,7 +109,10 @@ A tablet-based experience based around storing immense amounts of sheet music an
 
 A web based chat program that allows for traditional registered user to registered user chat as well as on the fly chat instances (registered user to guest or even guest to guest).  All data will be stored in a MSSQL database.  The interface will be completely web based to facilitate ease of access from any device as well as ease of developing an app in the future.
 
- * Group Size: 3
+ * Group Members:
+   * Michael Esry
+   * Bill Kolega
+   * Tyler Steiner
  * Looking for 1 more to assist with Javascript-MSSQL programming or User Experience/Web Interface design.
  * Meeting time: Monday Lab
  * Contact: tsteiner@ku.edu
