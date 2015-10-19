@@ -4,7 +4,7 @@
 
 ## Monday, October 26th:  
 1.  
-2.  
+2.  VR Universe (Nicole, Emily, David, Christine)
 3.  
 
 ## Friday, October 30th:  
