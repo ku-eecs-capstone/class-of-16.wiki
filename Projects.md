@@ -113,6 +113,5 @@ A web based chat program that allows for traditional registered user to register
    * Michael Esry
    * Bill Kolega
    * Tyler Steiner
- * Looking for 1 more to assist with Javascript-MSSQL programming or User Experience/Web Interface design.
  * Meeting time: Monday Lab
  * Contact: tsteiner@ku.edu
