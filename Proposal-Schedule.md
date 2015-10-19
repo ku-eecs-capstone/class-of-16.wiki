@@ -1,7 +1,6 @@
 ## Friday, October 23rd:  
 1.  
 2.  
-3.  
 
 ## Monday, October 26th:  
 1.  
