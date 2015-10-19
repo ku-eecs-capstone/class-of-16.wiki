@@ -55,9 +55,9 @@ Intuitive Geofences with actionable triggers.
  * Current Platform: Android
  * Possible Uses: Museum tours, interactive outdoor games, checkpoints for joggers.
 
-### 3D Linux Windows Manager
+### 3D Linux Window Manager
 
-Windows Manager for Linux system that uses 3D space. Specifically designed to interface with LeapMotion.
+Window Manager for Linux system that uses 3D space. Specifically designed to interface with LeapMotion.
 
  * Group Members:
    * Dawson Conway
