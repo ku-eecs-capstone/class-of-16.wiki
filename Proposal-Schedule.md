@@ -1,5 +1,5 @@
 ## Friday, October 23rd:  
-1.  
+1.  3D Linux Window Manager (Jordan, Dawson, Timothy, Parker)
 2.  
 
 ## Monday, October 26th:  
