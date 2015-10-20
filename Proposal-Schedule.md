@@ -1,11 +1,11 @@
 ## Friday, October 23rd:  
 1.  3D Linux Window Manager (Jordan, Dawson, Timothy, Parker)
 2.  
+3.  
 
 ## Monday, October 26th:  
 1.  
 2.  VR Universe (Nicole, Emily, David, Christina)
-3.  
 
 ## Friday, October 30th:  
 1.  Geofencing (Roxanne, Sam, Samuel, Gehrig, Joseph, Austin)
