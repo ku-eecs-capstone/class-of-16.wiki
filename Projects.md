@@ -2,7 +2,7 @@
 
 Easy to use POS system for local retailers
 
-* Group Size: ~5
+* Group Members: Jesse Van Winkle, Stephanie Sammons, Lacie Chavez, Charles Thomas
 * Contact: jessevanwinkle@gmail.com
 * Meeting Time: Wednesday Lab
 
