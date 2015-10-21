@@ -12,7 +12,7 @@ Easy to use POS system for local retailers
 * Contact: weifei6441@gmail.com, s584y458@ku.edu
 * Meeting time: Wednesday Lab
 
-### Eye Tracker
+### Theia
 
 Eye Tracking Software 
 
