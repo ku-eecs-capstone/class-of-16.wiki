@@ -4,7 +4,7 @@
 3.  
 
 ## Monday, October 26th:  
-1.  
+1.  Timeline Data Library (Zach, Sam, Lei, Michael, Harrison, Chinmay)
 2.  VR Universe (Nicole, Emily, David, Christina)
 
 ## Friday, October 30th:  
