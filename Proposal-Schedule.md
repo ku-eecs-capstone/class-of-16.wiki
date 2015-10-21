@@ -20,4 +20,4 @@
 ## Friday, November 6th:  
 1.  Eye Tracker (Joshua, Wes, Perry, Bridget, Josh, Christine, Paydon)
 2.  Fermata Sheetmusic (Eugene, Sikai, Kyle, Eric, Sam, Young)
-3.  
+3.  Inventory
