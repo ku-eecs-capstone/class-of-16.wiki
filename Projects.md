@@ -82,7 +82,7 @@ A VR Solar System exploration app for Occulus Rift or Google Cardboard with the 
 
 Assistive device for visual and hearing impairments.
 
- * Group Size: 8
+ * Group Members: Lynne Coblammers, John Dziadura, Josh Albrecht, Alexa Varady, David Young, Murl Westheffer, Austin Hofmann
  * Meeting time: Wednesday Lab
  * Contact: Murl (mwestheffer@gmail.com)
 
