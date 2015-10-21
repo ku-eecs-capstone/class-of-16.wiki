@@ -14,7 +14,7 @@
 
 ## Monday, November 2nd:  
 1.  Event Planner (Stefan, Taylor, Alex, Noah, Warren, Giordanno)
-2.  
+2.  Eye Tracker (Joshua, Wes, Perry, Bridget, Josh, Christine, Paydon)
 3.  
 
 ## Friday, November 6th:  
