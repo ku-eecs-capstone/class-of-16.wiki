@@ -4,7 +4,7 @@
 3.  
 
 ## Monday, October 26th:  
-1.  Timeline Data Library (Zach, Sam, Lei, Michael, Harrison, Chinmay)
+1.  
 2.  VR Universe (Nicole, Emily, David, Christina)
 
 ## Friday, October 30th:  
@@ -14,7 +14,7 @@
 
 ## Monday, November 2nd:  
 1.  Event Planner (Stefan, Taylor, Alex, Noah, Warren, Giordanno)
-2.  
+2.  Timeline Data Library (Zach, Sam, Lei, Michael, Harrison, Chinmay)
 3.  RideController Pro (Su, Wei, Jiahui, Lecheng)
 
 ## Friday, November 6th:  
