@@ -14,10 +14,10 @@
 
 ## Monday, November 2nd:  
 1.  Event Planner (Stefan, Taylor, Alex, Noah, Warren, Giordanno)
-2.  Eye Tracker (Joshua, Wes, Perry, Bridget, Josh, Christine, Paydon)
+2.  
 3.  RideController Pro (Su, Wei, Jiahui, Lecheng)
 
 ## Friday, November 6th:  
-1.  
+1.  Eye Tracker (Joshua, Wes, Perry, Bridget, Josh, Christine, Paydon)
 2.  
 3.  
