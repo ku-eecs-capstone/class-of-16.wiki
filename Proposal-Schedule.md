@@ -10,7 +10,7 @@
 ## Friday, October 30th:  
 1.  Geofencing (Roxanne, Sam, Samuel, Gehrig, Joseph, Austin)
 2.  Web Chat Service (Bill, Michael, Tyler)
-3.  (Alexa, Murl, Lynne, John, Josh, Jason, David)
+3.  (Alexa, Murl, Lynne, John, Josh, Jason, David, Austin)
 
 ## Monday, November 2nd:  
 1.  Event Planner (Stefan, Taylor, Alex, Noah, Warren, Giordanno)
