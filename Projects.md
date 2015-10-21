@@ -17,6 +17,7 @@ Easy to use POS system for local retailers
 Eye Tracking Software 
 
  * Group Size: 7 (Closed)
+ * Group: Joshua Marple, Bridget Davis, Paydon Wilson, Christine Perinchery, Perry Gowdy, Josh Werner, Wes Hoffman
  * Contact: joshua.marple@ku.edu
  * Meeting time: Wednesday 4-6pm, Another 2 hour slot Pending. 
  * Notes: This project will be in collaboration with Dr. Jon Brumberg of the 
