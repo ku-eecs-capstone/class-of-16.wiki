@@ -4,6 +4,7 @@
 3.  
 
 ## Monday, October 26th:  
+0. Danielle (EECS Office - Purchasing)  
 1.  
 2.  VR Universe (Nicole, Emily, David, Christina)
 
