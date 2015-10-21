@@ -1,6 +1,6 @@
 ## Friday, October 23rd:  
 1.  3D Linux Window Manager (Jordan, Dawson, Timothy, Parker)
-2.  
+2.  VR Yugioh (Jackson, John, Xi, Chris)
 3.  
 
 ## Monday, October 26th:  
