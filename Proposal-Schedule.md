@@ -16,7 +16,7 @@
 ## Monday, November 2nd:  
 1.  Event Planner (Stefan, Taylor, Alex, Noah, Warren, Giordanno)
 2.  Historic DV (Zach, Sam, Lei, Michael, Harrison, Chinmay)
-3.  RideController Pro (Su, Wei, Jiahui, Lecheng)
+3.  RideController Pro (Su, Wei, Jiahui, Lecheng, Yujie)
 
 ## Friday, November 6th:  
 1.  Theia (Joshua, Wes, Perry, Bridget, Josh, Christine, Paydon)
