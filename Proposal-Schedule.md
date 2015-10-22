@@ -24,3 +24,6 @@
 3.  Inventory Processing Software( Lacie, Stephanie, Jesse, Charles)
 
 ## Monday, November 9th:    
+1.  
+2.  
+3.  
