@@ -22,3 +22,5 @@
 1.  Theia (Joshua, Wes, Perry, Bridget, Josh, Christine, Paydon)
 2.  Fermata Sheetmusic (Eugene, Sikai, Kyle, Eric, Sam, Young)
 3.  Inventory Processing Software( Lacie, Stephanie, Jesse, Charles)
+
+## Monday, November 9th:    
