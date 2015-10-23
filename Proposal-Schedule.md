@@ -24,6 +24,6 @@
 3.  Inventory Processing Software( Lacie, Stephanie, Jesse, Charles)
 
 ## Monday, November 9th:    
-1.  
+1.  Compositr (Aleksander, Cole, Grant, Megan)
 2.  
 3.  
