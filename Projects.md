@@ -32,7 +32,7 @@ Designing and using an advanced JavaScript library to present biographical infor
 Chinmay (chinmay.ratnaparkhi@gmail.com), Lei (l290w868@gmail.com), Sam (shsudekum@gmail.com), Zach (zast@ku.edu)
  * Meeting time: Wednesday Lab
 
-### Event Planner
+### Chaperone
 
 iOS app to help plan around an event (ex. find a concert then restaurants around that are labeled "quick" so you can eat before then make it to the concert, etc.)
 
