@@ -25,7 +25,7 @@ All purchasing must got through official channels, and are subject to various Un
 
 #### Personal Equipment
 
-Personal equipment (for example, laptops) may be used for Capstone, as long as the Capstone project can be demoed,  as the department requested. For example, developing software on a personal laptop is not a problem.
+Personal equipment (for example, laptops) may be used for Capstone, as long as the Capstone project can be demoed,  as the department requires. For example, developing software on a personal laptop is not a problem.
 
 ----
 
