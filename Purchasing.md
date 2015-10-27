@@ -20,7 +20,7 @@ All purchasing must got through official channels, and are subject to various Un
 #### Cloud Computing
 
 * A group may purchase cloud-based computing resources. This may include compute time (when there is insufficient resources available in department), virtual machines, web-based services and APIs, DB time and space, ssh certification, continuous testing, restricted version control, etc.
-* Often, things can be prototyped locally, and should be first.
+* Often, things can be prototyped internally before being put into the cloud.
 * Any purchase of a web-based service must include a caping mechanism (for example, to avoid a DoS costing > $1k).
 
 #### Personal Equipment
