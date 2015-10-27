@@ -39,6 +39,7 @@ iOS app to help plan around an event (ex. find a concert then restaurants around
  * Group Size: 6 (Closed)
  * Contact: Stefan Mendoza (stefan.mendoza@ku.edu), Alex Ugarte (oso@ku.edu), Taylor Clay (tclay@ku.edu), Noah Benham (noah@ku.edu), Giordanno Castro (giordan12@me.com), Warren Scipio (warrenscipio@gmail.com)
  * Meeting Time: Monday Lab (4pm)
+ * Platform: iOS
 
 ### Geofence Audio Geo-Location Application
 
