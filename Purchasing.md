@@ -12,18 +12,18 @@ All purchasing must got through official channels, and are subject to various Un
 * Hardware for use in the the lab is straightforward.
 * The Capstone can not be used for any enhancements to personal equipment (example: buying a bigger disk for a personal laptop, buying a bigger graphics card for a home machine).
 
-### Software
+#### Software
 
 * KU already has licenses for many software products (like MATLAB).
 * Licenses for software to run on University of Kansas equipment should be straightforward is justifiable.
 
-### Cloud Computing
+#### Cloud Computing
 
 * A group may purchase cloud-based computing resources. This may include compute time (when there is insufficient resources available in department), virtual machines, web-based services and APIs, DB time and space, ssh certification, continuous testing, restricted version control, etc.
 * Often, things can be prototyped locally, and should be first.
 * Any purchase of a web-based service must include a caping mechanism (for example, to avoid a DoS costing > $1k).
 
-## Personal Equipment
+#### Personal Equipment
 
 Personal equipment (for example, laptops) may be used for Capstone, as long as the Capstone project can be demoed,  as the department requested. For example, developing software on a personal laptop is not a problem.
 
