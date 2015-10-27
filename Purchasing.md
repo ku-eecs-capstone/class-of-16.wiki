@@ -9,13 +9,13 @@ All purchasing must got through official channels, and are subject to various Un
 
 #### Hardware
 
-* Hardware for use in the the lab is straightforward.
+* Hardware for use in the the lab is straightforward, if justifiable.
 * The Capstone can not be used for any enhancements to personal equipment (example: buying a bigger disk for a personal laptop, buying a bigger graphics card for a home machine).
 
 #### Software
 
 * KU already has licenses for many software products (like MATLAB).
-* Licenses for software to run on University of Kansas equipment should be straightforward is justifiable.
+* Licenses for software to run on University of Kansas equipment should be straightforward, if justifiable.
 
 #### Cloud Computing
 
