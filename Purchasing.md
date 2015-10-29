@@ -16,6 +16,7 @@ All purchasing must got through official channels, and are subject to various Un
 
 * KU already has licenses for many software products (like MATLAB).
 * Licenses for software to run on University of Kansas equipment should be straightforward, if justifiable.
+* Some University-wide licenses may allow student to run specific software on their personal machines.
 
 #### Cloud Computing
 
