@@ -8,6 +8,8 @@ Easy to use POS system for local retailers
 
 ### RideController Pro
 
+BLE remote control mobile apps
+
 * Group Size: 5
 * Group Member: Su Yan, Wei Fei, Jiahui Wang, Lecheng Zheng, Yujie Deng
 * Contact: weifei6441@gmail.com, s584y458@ku.edu
