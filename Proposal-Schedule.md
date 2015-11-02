@@ -21,9 +21,9 @@
 ## Friday, November 6th:  
 1.  Theia (Joshua, Wes, Perry, Bridget, Josh, Christine, Paydon)
 2.  Fermata Sheetmusic (Eugene, Sikai, Kyle, Eric, Sam, Young)
-3.  Inventory Processing Software( Lacie, Stephanie, Jesse, Charles)
+3.  Compositr (Alexsander, Cole, Grant, Megan)
 
 ## Monday, November 9th:    
-1.  Compositr (Aleksander, Cole, Grant, Megan)
+1.  Inventory Processing Software( Lacie, Stephanie, Jesse, Charles)  
 2.  
 3.  
