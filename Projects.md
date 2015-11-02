@@ -6,9 +6,10 @@ Easy to use POS system for local retailers
 * Contact: jessevanwinkle@gmail.com
 * Meeting Time: Wednesday Lab
 
-### Mobile App for Bluetooth Remote Control Board
+### RideController Pro
 
-* Group Size: 4 (Closed)
+* Group Size: 5
+* Group Member: Su Yan, Wei Fei, Jiahui Wang, Lecheng Zheng, Yujie Deng
 * Contact: weifei6441@gmail.com, s584y458@ku.edu
 * Meeting time: Wednesday Lab
 
