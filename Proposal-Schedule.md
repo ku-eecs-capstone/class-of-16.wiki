@@ -14,7 +14,7 @@
 3.  VR/AR Assistive Device (Alexa, Murl, Lynne, John, Josh, Jason, David, Austin)
 
 ## Monday, November 2nd:  
-1.  Event Planner (Stefan, Taylor, Alex, Noah, Warren, Giordanno)
+1.  Chaperone (Stefan, Taylor, Alex, Noah, Warren, Giordanno)
 2.  Historic DV (Zach, Sam, Lei, Michael, Harrison, Chinmay)
 3.  RideController Pro (Su, Wei, Jiahui, Lecheng, Yujie)
 
