@@ -43,6 +43,11 @@ iOS app to help plan around an event (ex. find a concert then restaurants around
  * Contact: Stefan Mendoza (stefan.mendoza@ku.edu), Alex Ugarte (oso@ku.edu), Taylor Clay (tclay@ku.edu), Noah Benham (noah@ku.edu), Giordanno Castro (giordan12@me.com), Warren Scipio (warrenscipio@gmail.com)
  * Meeting Time: Monday Lab (4pm)
  * Platform: iOS
+ * Blog Posts:
+     * Design
+         * http://www.projectugarte.com/blog/2016/1/20/let-us-chaperone
+     * Code
+         * http://stefanmendoza.io/2015/12/29/chaperone-the-beginning/
 
 ### Geofence Audio Geo-Location Application
 
