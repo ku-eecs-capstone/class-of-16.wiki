@@ -103,7 +103,7 @@ A card game in a virtual world.
  * Looking for: Interest or knowledge in game engines (Unity, Unreal), interest or knowledge of c#
  * Meeting time: Wednesday lab
  * Contact: Jackson (j573m923@ku.edu)
-
+ * Blog Post 1: https://github.com/JMetcalfe201/VRCardGame/wiki/Blog-1:-Creating-a-Virtual-World
 
 ### iPad Smart Sheet Music
 
