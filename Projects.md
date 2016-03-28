@@ -115,9 +115,12 @@ A tablet-based experience based around storing immense amounts of sheet music an
  * Contact: Sikai Xiao (sxiao94@gmail.com), Eugene Raygoredetsky (eugenerku@gmail.com), Kyle Roush (roush.kyle@gmail.com), Sam Benson (sambenson@ku.edu), Eric Chanthorabout (e882c516@ku.edu), Young Liu
 (youngliu323@gmail.com)
 
-### Web-based Chat System
+### QuickChat
 
 A web based chat program that allows for traditional registered user to registered user chat as well as on the fly chat instances (registered user to guest or even guest to guest).  All data will be stored in a MSSQL database.  The interface will be completely web based to facilitate ease of access from any device as well as ease of developing an app in the future.
+
+* Blog
+  * http://mdesry.github.io/SeniorDesign/
 
  * Group Members:
    * Michael Esry
