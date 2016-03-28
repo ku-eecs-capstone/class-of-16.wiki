@@ -121,13 +121,12 @@ A web based chat program that allows for traditional registered user to register
 
 * Blog
   * http://mdesry.github.io/SeniorDesign/
-
- * Group Members:
+* Group Members:
    * Michael Esry
    * Bill Kolega
    * Tyler Steiner
- * Meeting time: Monday Lab
- * Contact: tsteiner@ku.edu
+* Meeting time: Monday Lab
+* Contact: tsteiner@ku.edu
 
 ### Compositor
 
