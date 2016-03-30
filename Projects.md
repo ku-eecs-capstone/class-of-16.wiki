@@ -74,8 +74,8 @@ File Manager for Linux system that uses 3D space. Specifically designed to inter
 
 A VR Solar System exploration app for Occulus Rift or Google Cardboard with the purpose of education. The goal is user interactivity and exploration to the particle level. 
 
+ * Website: http://nicolemaneth.com/VRUniverse
  * Group Size: 4
- * Looking for: Graphics, Android, VR experience or interest
  * Meeting time: Monday Lab
  * Contact: Nicole (nicole.maneth@gmail.com), Emily (easmith5@ku.edu), David (dgier@ku.edu), Christina Schoenrogge (147.christina.s@gmail.com)
 
