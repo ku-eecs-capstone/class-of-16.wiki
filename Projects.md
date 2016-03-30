@@ -103,6 +103,8 @@ A card game in a virtual world.
 
 A tablet-based experience based around storing immense amounts of sheet music and assisting musicians during practice and performance. The application will highlight where the performer is in the music and turn the pages as they play in a tactile, clean, and smooth interface.
 
+Blog - http://sxiao94.github.io/FermataMusic/
+
  * Group Size: 6
  * Looking for: Graphics, iOS, Music Theory specialists
  * Meeting time: Wednesday Lab
