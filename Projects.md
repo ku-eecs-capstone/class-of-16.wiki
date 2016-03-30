@@ -87,7 +87,7 @@ Assistive device for visual and hearing impairments.
  * Group Members: Lynne Coblammers, John Dziadura, Josh Albrecht, Alexa Varady, David Young, Murl Westheffer, Austin Hofmann
  * Meeting time: Wednesday Lab
  * Contact: Murl (mwestheffer@gmail.com)
- * Blog: teamvivid.blogspot.com
+ * Blog: https://teamvivid.blogspot.com
 
 ### Oculus Rift Yu-Gi-Oh
 
