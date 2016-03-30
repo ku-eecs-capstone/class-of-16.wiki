@@ -45,6 +45,7 @@ iOS app to help plan around an event (ex. find a concert then restaurants around
 
 Intuitive Geofences with actionable triggers.
 
+ * [Blog Post 1](https://foxannefoxanne.github.io/Cortez-Mobile/)
  * Group Size: 6
      * Roxanne Calderon
      * Joseph Champion 
