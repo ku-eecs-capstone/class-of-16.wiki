@@ -1,11 +1,3 @@
-### Inventory and Sales Software
-
-Easy to use POS system for local retailers
-
-* Group Members: Jesse Van Winkle, Stephanie Sammons, Lacie Chavez, Charles Thomas
-* Contact: jessevanwinkle@gmail.com
-* Meeting Time: Wednesday Lab
-
 ### RideController Pro
 
 BLE remote control mobile apps
