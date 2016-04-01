@@ -127,6 +127,7 @@ A web based chat program that allows for traditional registered user to register
 ### Compositor
 
 A System for Composing Declarative Scoring Logic
+Blog: [compositr.github.io](http://compositr.github.io/)
 
 Currently:
 * Alek Eskilson
