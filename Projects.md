@@ -6,6 +6,7 @@ BLE remote control mobile apps
 * Group Member: Su Yan, Wei Fei, Jiahui Wang, Lecheng Zheng, Yujie Deng
 * Contact: weifei6441@gmail.com, s584y458@ku.edu
 * Meeting time: Wednesday Lab
+* Blog Website: http://wfei26.wix.com/ridecontrollerpro 
 
 ### Theia
 
