@@ -151,7 +151,7 @@ We'll probably use the following:
 
 LOLTEAM is a league of legends statistic website with integrated graphs and party suggestion features.
 
-* Blog: <http://lchavez287.github.io/blog>
+* Blog: <https://github.com/LOL-Senior-Design-Project/senior_design_project/wiki/Blog>
 * Group Members: Lacie Chavez, Stephanie Sammons
 * Meeting Time: Wednesday Lab
 * Contact: Lacie <l542c849@ku.edu>
