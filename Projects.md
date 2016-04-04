@@ -63,6 +63,7 @@ Intuitive Geofences with actionable triggers.
 
 File Manager for Linux system that uses 3D space. Specifically designed to interface with LeapMotion.
 
+ * [Blog Post 1](https://github.com/MeapLotion/LeapTop/wiki/The-Blog.com) 
  * Group Members:
    * Dawson Conway
    * Jordan Miller
