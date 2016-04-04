@@ -147,3 +147,11 @@ We'll probably use the following:
 * iOS/Android - Data entry, score reporting
 
 
+### LOLTEAM
+
+LOLTEAM is a league of legends statistic website with integrated graphs and party suggestion features.
+
+   *Group Members: Lacie Chavez, Stephanie Sammons
+   *Meeting Time: Wednesday Lab
+   *Contact: Lacie <l542c849@ku.edu>
+  
