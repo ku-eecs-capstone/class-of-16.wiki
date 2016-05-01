@@ -10,7 +10,7 @@ BLE remote control mobile apps
 * Polished Blog (New): http://wfei26.wix.com/rcpro
 
 
-Eye Tracking Software 
+### Eye Tracking Software 
 
  * Group Size: 7 (Closed)
  * Group: Bridget Davis, Perry Gowdy, Wes Hoffman, Joshua Marple, Christine Perinchery, Josh Werner, Paydon Wilson
