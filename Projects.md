@@ -7,7 +7,7 @@ BLE remote control mobile apps
 * Contact: weifei6441@gmail.com, s584y458@ku.edu
 * Meeting time: Wednesday Lab
 * Blog Website: http://wfei26.wix.com/ridecontrollerpro 
-
+* Polished Bolg Website (New): http://wfei26.wix.com/rcpro
 ### Theia
 
 Eye Tracking Software 
