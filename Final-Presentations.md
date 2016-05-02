@@ -14,7 +14,7 @@ https://quickchatproject.com/QuickChatDemoVideo.mp4
 https://www.youtube.com/watch?v=OEOW17YyMIU​  
 
 ### VR Card Game
-https://youtu.be/UmHhIX_H_hI​  
+https://www.youtube.com/watch?v=UmHhIX_H_hI&feature=youtu.be  
 
 ### Theia
 https://vimeo.com/164958766  
