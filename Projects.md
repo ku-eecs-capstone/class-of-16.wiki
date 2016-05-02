@@ -42,11 +42,12 @@ iOS app to help plan around an event (ex. find a concert then restaurants around
      * Code
          * http://stefanmendoza.io/2015/12/29/chaperone-the-beginning/
 
-### Geofence Audio Geo-Location Application
+### Cortez
 
-Intuitive Geofences with actionable triggers.
+Intuitive Geofences with actionable triggers for digital exploration.
 
- * [Blog Post 1](https://foxannefoxanne.github.io/Cortez-Mobile/)
+ * [Blog Post 1](https://web.archive.org/web/20160502182739/https://foxannefoxanne.github.io/Cortez-Mobile/)
+ * [Polished Blog Post 2](https://foxannefoxanne.github.io/Cortez-Mobile/)
  * Group Size: 6
      * Roxanne Calderon
      * Joseph Champion 
