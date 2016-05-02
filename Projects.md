@@ -120,7 +120,7 @@ Blog - http://sxiao94.github.io/FermataMusic/
 A web based chat program that allows for traditional registered user to registered user chat as well as on the fly chat instances (registered user to guest or even guest to guest).  All data will be stored in a MSSQL database.  The interface will be completely web based to facilitate ease of access from any device as well as ease of developing an app in the future.
 
 * Final Blog
-  * http://quickchatproject.com/blog/
+  * http://quickchatproject.com/blog/FinalBlog.html
 * Blog
   * http://mdesry.github.io/SeniorDesign/
 * Group Members:
