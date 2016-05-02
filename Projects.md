@@ -135,7 +135,10 @@ A web based chat program that allows for traditional registered user to register
 A System for Composing Declarative Scoring Logic
 
 Blog: [compositr.github.io](http://compositr.github.io/)
+
 Video: [Compositor](https://www.youtube.com/watch?v=vR5WltLWC7M)
+
+HN Post: [Compositr – A System for Declaring and Interpreting Scoring Logic](https://news.ycombinator.com/item?id=11615735)
 
 Currently:
 * Alek Eskilson
