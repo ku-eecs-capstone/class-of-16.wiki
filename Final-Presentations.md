@@ -1,4 +1,4 @@
-## A
+## Monday
 
 ### H.A.N.D.S.
 http://the-hands-team.github.io/H.A.N.D.S./  
@@ -21,7 +21,7 @@ https://drive.google.com/file/d/0B_SmWf0oK6g5dlFhLWFYWHA1enM/view?usp=sharing​
 ### (if time) Theia
 https://vimeo.com/164958766  
 
-## B
+## Wednesday
 
 ### Chaperone
 https://www.youtube.com/watch?v=RZ7NeFWNi1k&feature=youtu.be  
