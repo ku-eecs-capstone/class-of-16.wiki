@@ -121,7 +121,7 @@ A web based chat program that allows for traditional registered user to register
 
 * Final Blog
   * http://quickchatproject.com/blog/FinalBlog.html
-* Post to HackerNews
+* Post to Hacker News
   * https://news.ycombinator.com/item?id=11624593
 * Blog
   * http://mdesry.github.io/SeniorDesign/
