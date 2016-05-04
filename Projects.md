@@ -103,11 +103,11 @@ A card game in a virtual world.
  * Contact: Jackson (j573m923@ku.edu)
  * Blog Post 1: https://github.com/JMetcalfe201/VRCardGame/wiki/Blog-1:-Creating-a-Virtual-World
 
-### iPad Smart Sheet Music
+### Fermata iPad Smart Sheet Music
 
 A tablet-based experience based around storing immense amounts of sheet music and assisting musicians during practice and performance. The application will highlight where the performer is in the music and turn the pages as they play in a tactile, clean, and smooth interface.
 
-Blog - http://sxiao94.github.io/FermataMusic/
+Final Blog - http://sxiao94.github.io/FermataMusic/
 
  * Group Size: 6
  * Looking for: Graphics, iOS, Music Theory specialists
