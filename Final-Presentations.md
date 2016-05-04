@@ -24,7 +24,7 @@ https://vimeo.com/164958766
 ## Wednesday
 
 ### Chaperone
-https://www.youtube.com/watch?v=RZ7NeFWNi1k&feature=youtu.be  
+https://www.youtube.com/watch?v=7zCEqCG-83Q​  
 
 ### Historical Data Visualization
 https://drive.google.com/file/d/0B1DCaSDFKHxTSEZaZWxvTXhqUGc/view?pref=2&pli=1  
@@ -37,4 +37,3 @@ https://www.youtube.com/watch?v=y8vKwJI-2Cc​
 
 ### Compositor
 https://www.youtube.com/watch?v=vR5WltLWC7M (TBU)
-
