@@ -41,6 +41,8 @@ iOS app to help plan around an event (ex. find a concert then restaurants around
          * http://www.projectugarte.com/blog/2016/1/20/let-us-chaperone
      * Code
          * http://stefanmendoza.io/2015/12/29/chaperone-the-beginning/
+     * Final Blog:
+         * https://medium.com/@stefanmendoza/chaperone-3d9bfd808a65#.96z6sf8ge
 
 ### Cortez
 
